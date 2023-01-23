@@ -1,0 +1,24 @@
+=======
+Welcome
+=======
+
+This is a test to see how will this stuff look like
+
+Indigo is a light-weight web-framework in Go for API development. It provides a great performance
+achieved by memory-allocations efficient approach and brings powerful built-in router ``inbuilt``
+with following features:
+
+- Middlewares
+- Groups
+- Dynamic routing on templates
+- Error handlers
+
+
+Indigo by itself provides following features:
+
+- Performance (TODO: add benchmarks)
+- Streaming body processing (can be achieved by using callback-based processing and using an ``io.Reader``
+  wrapper)
+- Server-wide settings that allows you to precisely tune every aspect
+- Response builder that makes code more elegant
+- Connection hijacking
